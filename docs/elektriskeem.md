@@ -42,6 +42,13 @@ Mõlemad foorid on papist karbis, NodeMCU ja protoboard on kuumliimiga kinni. Ka
 summutab löögi ja kuumliim hoiab plaate paigal. Mõlemad foorid kukutati 30 cm kõrguselt ja töötasid
 edasi. Kui pärast kukkumist mõni tuli ei põle, vaata kõigepealt Dupont-pesasid.
 
+Autode foor (punane, kollane, roheline) on karbi pealmisel küljel, jalakäijate foor (punane, roheline)
+külgseinal. USB-kaabel tuleb välja karbi otsast. Teine foor on samasugune.
+
+| Üldvaade | USB-kaabli pool |
+|---|---|
+| ![Foor papist karbis: autode ja jalakäijate tuled](foor.jpg) | ![Karbi ots, kust tuleb USB-kaabel](foor-usb.jpg) |
+
 ## Kontroll enne veebilehe kasutamist
 
 1. Laadi `sketch_valgusfoor/sketch_valgusfoor.ino` plaadile.
