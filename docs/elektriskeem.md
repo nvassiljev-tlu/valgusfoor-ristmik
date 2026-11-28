@@ -29,8 +29,40 @@ Plaadil on kolm GND viiku, sobib ükskõik milline.
 | 1 | kollane LED, 5 mm | |
 | 2 | roheline LED, 5 mm | autodele ja jalakäijatele |
 | 5 | takisti 220 Ω | sobib 150–330 Ω |
-| 1 | makettplaat ja juhtmed | |
+| 1 | protoboard (augukestega jootmisplaat) | LED-id ja takistid on sellele joodetud |
+| 6 | juhe, ühes otsas Dupont-pesa („emane“) | protoboardilt NodeMCU viikudele D1–D5 ja GND |
+| 1 | papist karp, kuumliim | korpus, vt [Korpus ja põrutuskindlus](#korpus-ja-põrutuskindlus) |
 | 1 | micro-USB **andmekaabel** | ainult laadimiseks mõeldud kaabliga arvuti plaati ei näe |
+
+## Kokkupanek
+
+LED-id ja takistid on joodetud protoboardile. Protoboardilt lähevad kuus juhet NodeMCU viikudele D1, D2,
+D3, D4, D5 ja GND. Juhtme otsas on Dupont-pesa, mis lükatakse plaadi viigu peale, nii et NodeMCU-d
+pole vaja jootma ja selle saab vajadusel välja vahetada.
+
+- LED-i pikk jalg (anood) läheb takisti ja viigu poole, lühike jalg (katood) GND poole.
+- Painuta jalg enne jootmist ümber takisti jala või läbi protoboardi augu, nii et see püsib ka ilma
+  tinata paigal. Ühel meie fooril tuli autode rohelise anoodi ja takisti vaheline jootekoht lahti, sest
+  jalg oli ainult otsapidi vastu pandud. Viik D5 töötas, aga LED ei süttinud.
+- Pärast jootmist kontrolli iga tuld eraldi (vt [Kontroll](#kontroll-enne-veebilehe-kasutamist)), siis
+  on kohe näha, kui mõni LED ei sütti või kaks juhet on vahetusse läinud.
+
+## Korpus ja põrutuskindlus
+
+Mõlemad füüsilised foorid on oma papist karbis. NodeMCU ja protoboard on kuumliimiga karbi külge
+kinnitatud, USB-kaabel tuleb karbist välja.
+
+Foorid peavad 30 cm kukkumise vastu, sest:
+
+- karp koos elektroonikaga on kerge, seega on löögi energia väike;
+- papp annab löögil järele ja summutab selle;
+- kuumliim hoiab plaate paigal, nii et need ei loksu karbis ega põrka vastu seina, ja on ise veidi
+  elastne.
+
+Katse: mõlemad foorid kukutati 30 cm kõrguselt. Mõlemad jäid terveks ja töötasid edasi.
+
+Kui pärast kukkumist mõni tuli ei põle, vaata kõigepealt Dupont-pesasid NodeMCU viikudel: need on
+ainult peale lükatud ja võivad lahti tulla.
 
 ## Takisti valik
 
@@ -56,10 +88,12 @@ jaoks kasuta toitega jaoturit või arvuti eri porte.
 2. Ava Arduino IDE Serial Monitor: 115200 baudi, reavahetus „New Line“. Plaat kirjutab `READY` ja
    autode kollane vilgub.
 3. Saada `KES?` – plaat vastab oma kiibi numbriga, nt `SEADE:3F2A1C,-,-` (foori pole veel määratud).
-4. Saada `TULED:11111` – kõik viis LED-i põlevad. `TULED:22222` – kõik vilguvad, `TULED:00000` – kõik
+4. Saada ükshaaval `TULED:10000`, `TULED:01000`, `TULED:00100`, `TULED:00010` ja `TULED:00001` – iga
+   kord põleb ainult üks LED: autode punane, kollane, roheline, jalakäijate punane, roheline.
+5. Saada `TULED:11111` – kõik viis LED-i põlevad. `TULED:22222` – kõik vilguvad, `TULED:00000` – kõik
    on kustus.
-5. Kui 5 s jooksul uut käsku ei tule, kirjutab plaat `RIKE` ja vilgutab jälle kollast. Nii peabki.
-6. Sulge Serial Monitor enne veebilehe kasutamist, sest porti saab korraga kasutada ainult üks programm.
+6. Kui 5 s jooksul uut käsku ei tule, kirjutab plaat `RIKE` ja vilgutab jälle kollast. Nii peabki.
+7. Sulge Serial Monitor enne veebilehe kasutamist, sest porti saab korraga kasutada ainult üks programm.
 
 ## Kui plaat ei käivitu
 

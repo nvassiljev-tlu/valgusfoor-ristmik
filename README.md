@@ -160,9 +160,12 @@ muuda `js/junction.js` ja käivita ohutustest.
 
 ## Esitamiseks vajalik
 
-- [ ] Toimiv lahendus (esitlus 30. novembril algaval nädalal)
+- [x] Toimiv lahendus (esitlus 30. novembril algaval nädalal)
+- [x] Iga osaleja kohta vähemalt üks füüsiline ja üks ekraanil toimiv foor – 2 füüsilist ESP8266
+      foori, ekraanil 8 autode ja 9 ülekäiguraja foori
 - [x] Hommikune, õhtune ja öörežiim (tarkvaras)
-- [ ] Vähemalt 1 kaubandusliku välimusega, põrutuskindel (30 cm kukkumine) komponent
+- [x] Vähemalt 1 kaubandusliku välimusega, põrutuskindel (30 cm kukkumine) komponent – füüsilised
+      foorid papist karbis, vt [Korpus ja põrutuskindlus](docs/elektriskeem.md#korpus-ja-põrutuskindlus)
 - [x] Elektriskeem – [docs/elektriskeem.md](docs/elektriskeem.md)
 - [x] Andmete liikumise skeem + pakettide näited – [docs/andmevoog.md](docs/andmevoog.md)
 - [x] Installijuhend – [docs/installijuhend.md](docs/installijuhend.md)

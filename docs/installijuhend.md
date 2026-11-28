@@ -36,7 +36,10 @@ kompileerida, veebileht koosneb tavalistest failidest.
 | Jalakäijate punane, roheline | D1, D2 |
 | Kõigi LED-ide miinus | GND |
 
-Iga LED-iga on jadamisi takisti 220 Ω ja LED-i pikk jalg on takisti poole.
+Iga LED-iga on jadamisi takisti 220 Ω ja LED-i pikk jalg on takisti poole. Meie foorides on LED-id ja
+takistid joodetud protoboardile ning juhtmed lükatud Dupont-pesadega NodeMCU viikudele, kõik on
+kuumliimiga papist karbis; vt [Kokkupanek](elektriskeem.md#kokkupanek) ja
+[Korpus](elektriskeem.md#korpus-ja-põrutuskindlus).
 
 ## 3. Püsivara plaatidele
 
@@ -61,7 +64,8 @@ Tee seda iga plaadiga üks kord ja uuesti siis, kui `sketch_valgusfoor.ino` muut
    RTS pin…“.
 8. Kontrolli plaati Serial Monitoriga (115200 baudi, „New Line“), nagu kirjas
    [elektriskeemi juhendis](elektriskeem.md#kontroll-enne-veebilehe-kasutamist): plaat kirjutab
-   `READY`, `KES?` peale vastab `SEADE:…` ja `TULED:11111` paneb kõik LED-id põlema.
+   `READY`, `KES?` peale vastab `SEADE:…`, `TULED:10000` … `TULED:00001` süütavad ükshaaval iga LED-i
+   ja `TULED:11111` paneb kõik LED-id põlema.
 9. **Sulge Serial Monitor**, muidu ei saa veebileht porti avada.
 
 ## 4. Veebileht
