@@ -29,11 +29,6 @@
     <marker id="kiir" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto">
       <path d="M0 0 L10 5 L0 10 z" fill="#6e7179"/>
     </marker>
-    <symbol id="hoiatus" viewBox="0 0 12 11">
-      <path d="M6 0.5 L11.5 10.5 H0.5 Z" fill="#f59e0b"/>
-      <rect x="5.3" y="3.6" width="1.4" height="3.8" fill="#ffffff"/>
-      <rect x="5.3" y="8.2" width="1.4" height="1.3" fill="#ffffff"/>
-    </symbol>
   </defs>
 
   <rect width="1120" height="760" rx="16" fill="#ffffff"/>
@@ -44,34 +39,25 @@
   <text x="40" y="122" class="lbl">Ühendused</text>
   <text x="40" y="146" class="small">Tuli</text>
   <text x="212" y="146" class="small">Viik</text>
-  <text x="252" y="146" class="small">GPIO</text>
   <line x1="40" y1="155" x2="296" y2="155" stroke="#e1e3e8"/>
   <circle cx="47" cy="172" r="5.5" fill="#e5484d"/>
   <text x="60" y="176" class="txt">Jalakäijate punane</text>
   <text x="212" y="176" class="lbl">D1</text>
-  <text x="252" y="176" class="txt">5</text>
   <circle cx="47" cy="196" r="5.5" fill="#2f9e5e"/>
   <text x="60" y="200" class="txt">Jalakäijate roheline</text>
   <text x="212" y="200" class="lbl">D2</text>
-  <text x="252" y="200" class="txt">4</text>
   <circle cx="47" cy="220" r="5.5" fill="#e5484d"/>
   <text x="60" y="224" class="txt">Autode punane</text>
   <text x="212" y="224" class="lbl">D3</text>
-  <text x="252" y="224" class="txt">0</text>
-  <use href="#hoiatus" x="266" y="214" width="12" height="11"/>
   <circle cx="47" cy="244" r="5.5" fill="#ffd23f" stroke="#e8a200"/>
   <text x="60" y="248" class="txt">Autode kollane</text>
   <text x="212" y="248" class="lbl">D4</text>
-  <text x="252" y="248" class="txt">2</text>
-  <use href="#hoiatus" x="266" y="238" width="12" height="11"/>
   <circle cx="47" cy="268" r="5.5" fill="#2f9e5e"/>
   <text x="60" y="272" class="txt">Autode roheline</text>
   <text x="212" y="272" class="lbl">D5</text>
-  <text x="252" y="272" class="txt">14</text>
   <circle cx="47" cy="292" r="5.5" fill="#26282c"/>
   <text x="60" y="296" class="txt">Kõigi LED-ide miinus</text>
   <text x="212" y="296" class="lbl">GND</text>
-  <text x="252" y="296" class="txt">–</text>
 
   <text x="40" y="350" class="lbl">Mitu füüsilist foori</text>
   <text x="40" y="372" class="txt">Iga foor on eraldi plaat sama skeemi ja</text>
@@ -167,15 +153,6 @@
     <text x="498" y="570.5">GND</text>
   </g>
 
-  <g class="gpio">
-    <text x="524" y="174">GPIO5</text>
-    <text x="524" y="206">GPIO4</text>
-    <text x="524" y="238">GPIO0</text>
-    <text x="524" y="270">GPIO2</text>
-    <text x="524" y="366">GPIO14</text>
-  </g>
-  <use href="#hoiatus" x="559" y="228" width="12" height="11"/>
-  <use href="#hoiatus" x="559" y="260" width="12" height="11"/>
 
   <rect x="774" y="154" width="154" height="108" rx="14" class="housing"/>
   <text x="774" y="145" class="lbl">Jalakäijate foor</text>
@@ -258,10 +235,10 @@
   <path d="M1020 224 V306" stroke="#8a8f98" stroke-width="3" stroke-linecap="round"/>
   <path d="M1040 224 V288" stroke="#8a8f98" stroke-width="3" stroke-linecap="round"/>
   <text x="1020" y="326" text-anchor="middle" class="lbl">+</text>
-  <text x="1040" y="308" text-anchor="middle" class="lbl">–</text>
+  <text x="1040" y="308" text-anchor="middle" class="lbl">-</text>
   <text x="970" y="352" class="small">pikk jalg: + anood</text>
   <text x="970" y="368" class="small">→ takisti poole</text>
-  <text x="970" y="390" class="small">lühike jalg: – katood</text>
+  <text x="970" y="390" class="small">lühike jalg: - katood</text>
   <text x="970" y="406" class="small">→ GND poole</text>
 
   <rect x="80" y="456" width="160" height="104" rx="8" fill="#2b2f36"/>
@@ -279,7 +256,7 @@
   <rect x="540" y="598" width="548" height="140" rx="12" fill="#fff8e6" stroke="#f0c36d"/>
   <text x="558" y="622" class="lbl">Meeldejätmiseks</text>
   <text x="558" y="646" class="txt">• Viik HIGH → LED põleb. 220 Ω hoiab voolu ≈ 6 mA (viik talub 12 mA).</text>
-  <text x="558" y="668" class="txt">• LED-i pikk jalg (+) läheb takisti poole, lühike jalg (–) GND poole.</text>
+  <text x="558" y="668" class="txt">• LED-i pikk jalg (+) läheb takisti poole, lühike jalg (-) GND poole.</text>
   <text x="558" y="690" class="txt">• D3 ja D4 peavad plaadi käivitumisel olema HIGH. Kui plaat ei käivitu,</text>
   <text x="570" y="708" class="txt">tõsta autode punane D7-le ja kollane D6-le ning muuda sketšis kaks rida</text>
   <text x="570" y="726" class="txt">(vt docs/elektriskeem.md).</text>
